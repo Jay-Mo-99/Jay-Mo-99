@@ -65,10 +65,6 @@ Here are some ideas to get you started:
 </div>
 
 <br>
-<h3 align="center">🏆 LeetCode Status 🏆</h3>
-<p align="center">
-  <img src="https://leetcode-stats.vercel.app/api?username=jaym991776&theme=dark" alt="LeetCode Stats" />
-</p>
 
 
 <br>
